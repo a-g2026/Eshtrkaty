@@ -1,5 +1,5 @@
 /* اشتركاتي — service worker: يعمل بدون إنترنت ويتحدث تلقائياً عند رفع نسخة جديدة */
-const CACHE = "ishtirakati-v5";
+const CACHE = "ishtirakati-v6";
 const CORE = ["./", "index.html", "manifest.json", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "favicon.png", "icon.svg"];
 
 self.addEventListener("install", (e) => {
